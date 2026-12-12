@@ -1,0 +1,27 @@
+---
+layout: default
+---
+<header class="cover">
+  <div>
+    <h1 lang="en">Half <em>a</em> Turn</h1>
+    <p>{{ site.description }}</p>
+  </div>
+  <div class="dial" aria-hidden="true"></div>
+</header>
+<section class="notes" aria-labelledby="notes-heading">
+  <h2 id="notes-heading">작업 노트</h2>
+  <ul>
+    {% for post in site.posts %}
+    <li>
+      <a href="{{ post.url | relative_url }}">
+        <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y.%m.%d" }}</time>
+        <div>
+          <h3>{{ post.title | escape }}</h3>
+          {% if post.description %}<p>{{ post.description | escape }}</p>{% endif %}
+        </div>
+        <span class="arrow" aria-hidden="true">↗</span>
+      </a>
+    </li>
+    {% endfor %}
+  </ul>
+</section>

@@ -1,0 +1,82 @@
+:root {
+  color-scheme: light;
+  --paper: #f8f6f0;
+  --ink: #22231e;
+  --muted: #5a5b52;
+  --line: #cccac0;
+  --accent: #b4472a;
+  font-family: "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+}
+* { box-sizing: border-box; }
+body {
+  max-width: 68rem;
+  margin: 0 auto;
+  padding: 0 clamp(1.25rem, 5vw, 4rem);
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+a { color: inherit; text-underline-offset: .2em; }
+a:hover { color: var(--accent); }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.cover {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  padding: clamp(4.5rem, 10vw, 9rem) 0 clamp(3rem, 7vw, 6rem);
+}
+.cover h1 {
+  font: normal clamp(3.6rem, 9vw, 7.6rem)/1 Georgia, "Times New Roman", serif;
+  letter-spacing: -.065em;
+  margin: 0;
+}
+.cover h1 em { color: var(--accent); }
+.cover p, .notes p { color: var(--muted); line-height: 1.75; margin: 1.2rem 0 0; }
+.cover p { max-width: 31em; }
+.dial {
+  flex: none;
+  width: clamp(5rem, 12vw, 9rem);
+  aspect-ratio: 1;
+  border: 1px solid var(--accent);
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--accent) 50%, transparent 50%);
+}
+.notes { border-top: 2px solid var(--ink); }
+.notes h2 { font-size: 1rem; margin: 1.2rem 0 2.2rem; }
+.notes ul { list-style: none; padding: 0; margin: 0; }
+.notes li { border-top: 1px solid var(--line); }
+.notes li a {
+  display: grid;
+  grid-template-columns: 7.5rem 1fr auto;
+  align-items: baseline;
+  gap: 1rem;
+  padding: 1.5rem 0;
+  text-decoration: none;
+}
+time, .back, footer { font-size: .875rem; color: var(--muted); }
+time { font-variant-numeric: tabular-nums; }
+.notes h3 { margin: 0; font-size: 1.3rem; }
+.notes p { margin: .35rem 0 0; font-size: .95rem; }
+.arrow { font-size: 1.3rem; }
+footer {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid var(--line);
+  margin: clamp(4rem, 9vw, 8rem) 0 2rem;
+  padding-top: 1.25rem;
+}
+footer a, .back { text-decoration: none; }
+.article { max-width: 42rem; margin: clamp(3rem, 8vw, 6rem) auto; }
+.article header { border-bottom: 1px solid var(--line); margin: 3.5rem 0 2rem; }
+.article h1 { font-size: clamp(2.1rem, 6vw, 3.75rem); line-height: 1.23; letter-spacing: -.055em; margin: .65rem 0 1.5rem; }
+.article p, .article li { font-size: 1.08rem; line-height: 1.9; }
+.article img { max-width: 100%; height: auto; }
+.article pre { padding: 1rem; overflow: auto; background: #eeece5; }
+@media (max-width: 40rem) {
+  .cover { align-items: flex-start; gap: .8rem; }
+  .dial { width: 2.4rem; margin-top: .35rem; }
+  .notes li a { grid-template-columns: 1fr auto; gap: .5rem; }
+  .notes time { grid-column: 1 / -1; }
+}
