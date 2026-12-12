@@ -9,19 +9,7 @@ layout: default
   <div class="dial" aria-hidden="true"></div>
 </header>
 <section class="notes" aria-labelledby="notes-heading">
-  <h2 id="notes-heading">작업 노트</h2>
-  <ul>
-    {% for post in site.posts %}
-    <li>
-      <a href="{{ post.url | relative_url }}">
-        <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y.%m.%d" }}</time>
-        <div>
-          <h3>{{ post.title | escape }}</h3>
-          {% if post.description %}<p>{{ post.description | escape }}</p>{% endif %}
-        </div>
-        <span class="arrow" aria-hidden="true">↗</span>
-      </a>
-    </li>
-    {% endfor %}
-  </ul>
+  <h2 id="notes-heading">Work notes</h2>
+  {% include category-nav.html %}
+  {% include post-list.html posts=site.posts %}
 </section>

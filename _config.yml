@@ -1,6 +1,6 @@
 title: Half a Turn
-description: 로봇 부품을 만들며 AI에 맡긴 일과 작업대에서 직접 확인한 것을 기록합니다.
-lang: ko
+description: A work log about building robot parts, asking AI for help, and checking the answers at the bench.
+lang: en
 timezone: Asia/Seoul
 url: https://halfaturn.github.io
 permalink: /notes/:title/

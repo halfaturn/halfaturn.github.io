@@ -1,7 +1,7 @@
 ---
-title: "작업 노트를 열며"
-description: "로봇 부품 개발에 AI를 써 보는 과정을 담을 자리."
+title: "Opening the notebook"
+description: "What happens between asking a question and checking the answer at the bench?"
 ---
-도면을 그릴 때, 센서 신호를 읽을 때, 처음 보는 코드를 손볼 때. 로봇 부품 하나를 만드는 과정에는 AI에게 물어볼 만한 순간이 여럿 있다.
+Making a robot part gives me plenty of occasions to ask AI a question. I might be drawing a part, reading a sensor signal, or trying to follow an unfamiliar piece of code.
 
-이곳에는 그중 한 장면씩 남기려 한다. 무엇을 물었는지, 답을 보고 어떤 선택을 했는지, 그리고 실제 부품이나 측정값으로 어디까지 확인했는지.
+I want to record those moments one at a time. What did I ask? What did I decide after reading the answer? And how much of it could I check against a real part or a measurement?

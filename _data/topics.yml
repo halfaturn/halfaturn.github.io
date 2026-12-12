@@ -1,0 +1,6 @@
+- name: Robots
+  slug: robots
+- name: Robot Actuators
+  slug: robot-actuators
+- name: Testbeds
+  slug: testbeds

@@ -1,0 +1,12 @@
+---
+layout: default
+---
+<header class="category-heading">
+  <a class="back" href="{{ '/' | relative_url }}">Half a Turn</a>
+  <h1>{{ page.title }}</h1>
+</header>
+<section class="notes" aria-label="{{ page.title }} notes">
+  {% include category-nav.html %}
+  {% assign matching_posts = site.categories[page.topic] %}
+  {% include post-list.html posts=matching_posts %}
+</section>

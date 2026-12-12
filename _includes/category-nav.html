@@ -1,0 +1,6 @@
+<nav class="topics" aria-label="Browse notes by category">
+  <a href="{{ '/' | relative_url }}"{% unless page.topic %} aria-current="page"{% endunless %}>All notes</a>
+  {% for topic in site.data.topics %}
+  <a href="{{ '/categories/' | append: topic.slug | append: '/' | relative_url }}"{% if page.topic == topic.name %} aria-current="page"{% endif %}>{{ topic.name }}</a>
+  {% endfor %}
+</nav>
