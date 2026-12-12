@@ -5,9 +5,17 @@ layout: default
   <a class="back" href="{{ '/' | relative_url }}">← All notes</a>
   <article>
     <header>
+      {% if page.series %}<p class="series">{{ page.series | escape }} &nbsp; / &nbsp; {{ page.part | escape }}</p>{% endif %}
       <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time>
       <h1>{{ page.title | escape }}</h1>
     </header>
     {{ content }}
+    {% if page.series %}
+      <nav class="article-nav" aria-label="Series">
+        {% if page.previous and page.previous.series == page.series %}<a href="{{ page.previous.url | relative_url }}">← {{ page.previous.title | escape }}</a>{% endif %}
+        {% if page.next and page.next.series == page.series %}<a href="{{ page.next.url | relative_url }}">{{ page.next.title | escape }} →</a>{% endif %}
+      </nav>
+      <p class="watch">{% if page.youtube_id %}<a href="https://www.youtube.com/watch?v={{ page.youtube_id | escape }}">Watch {{ page.watch_label | escape }} on YouTube ↗</a>{% else %}<a href="https://www.youtube.com/@byhalfaturn/videos">Half a Turn Lab on YouTube ↗</a>{% endif %}</p>
+    {% endif %}
   </article>
 </div>
